@@ -1,0 +1,46 @@
+    body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: hsla(225, 38%, 30%, 0.741);
+    }
+
+    h1 {
+    text-align: center;
+    color: #f0ecec;
+    }
+
+    /* Input area styling */
+    .input-container {
+    text-align: center;
+    margin-bottom: 15px;
+    }
+
+    /* Inputs and buttons */
+    input, button {
+    padding: 8px;
+    font-size: 14px;
+    margin: 5px;
+    }
+
+    /* Table styling */
+    table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    }
+    th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+    }
+    th {
+    background-color: #f4f4f4;
+    }
+    tr.done {
+    background-color: #d4f8d4;
+    text-decoration: line-through;
+    }
+    /* Tasks close to deadline */
+    tr.deadline-soon {
+    background-color: #ffe5e5;
+    }

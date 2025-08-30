@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Todo List with Deadlines"ESLAM"</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <h1>Todo List with Deadlines</h1>
+  
+  <div class="input-container">
+    <input id="taskInput" type="text" placeholder="Enter task">
+    <input id="deadlineInput" type="datetime-local">
+    <button onclick="addTask()">Add Task</button>
+  </div>
+
+  <table id="taskTable">
+    <thead>
+      <tr>
+        <th>Task</th>
+        <th>Deadline</th>
+        <th>Status</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+  <script src="./js/script.js"></script>
+</body>
+</html>
